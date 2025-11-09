@@ -1,0 +1,183 @@
+body {
+  background-image: url('https://preview.redd.it/my-list-of-top-20-films-how-many-have-you-watched-from-this-v0-j05g35uwuene1.png?width=640&crop=smart&auto=webp&s=d3f37320a7de5d9c4eee9b3149bb61f18b7fad3e');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.75) 100%);
+  z-index: 0;
+}
+
+.App {
+  min-height: 100vh;
+  padding: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Header Styles */
+.MuiTypography-h4 {
+  color: white !important;
+  text-align: center;
+  margin-bottom: 2rem !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Search Bar Styles */
+.MuiTextField-root {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  border-radius: 8px !important;
+  backdrop-filter: blur(10px);
+}
+
+/* Movie Card Styles */
+.MuiCard-root {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: rgba(20, 20, 20, 0.9) !important;
+  backdrop-filter: blur(10px);
+  border-radius: 12px !important;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.MuiCard-root:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.4) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.MuiCardMedia-root {
+  height: 400px !important;
+  object-fit: cover;
+}
+
+.MuiCardContent-root {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+  padding: 16px !important;
+}
+
+/* Tabs Styles */
+.MuiTabs-root {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  border-radius: 8px;
+  margin-bottom: 2rem !important;
+}
+
+.MuiTab-root {
+  color: rgba(255, 255, 255, 0.7) !important;
+  font-weight: bold !important;
+}
+
+.Mui-selected {
+  color: white !important;
+}
+
+/* Loading Spinner */
+.MuiCircularProgress-root {
+  color: white !important;
+}
+
+/* Alert Styles */
+.MuiAlert-root {
+  border-radius: 8px !important;
+  margin-bottom: 2rem !important;
+}
+
+/* Favorite Button Styles */
+.MuiIconButton-root {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  margin: 8px !important;
+}
+
+.MuiIconButton-root:hover {
+  background-color: rgba(255, 255, 255, 1) !important;
+  transform: scale(1.1);
+}
+
+/* Container Styles */
+.MuiContainer-root {
+  background-color: rgba(0, 0, 0, 0.6);
+  border-radius: 16px;
+  padding: 24px !important;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+/* Grid Container */
+.MuiGrid-container {
+  padding: 16px 0;
+  gap: 24px;
+}
+
+/* Home Page Styles */
+.MuiTypography-h5 {
+  font-weight: 600 !important;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3) !important;
+  letter-spacing: 0.5px !important;
+}
+
+/* Tab Styles */
+.MuiTabs-root {
+  margin-bottom: 2rem !important;
+}
+
+.MuiTab-root {
+  font-size: 1.1rem !important;
+  text-transform: none !important;
+  min-width: 120px !important;
+  transition: all 0.3s ease !important;
+}
+
+.MuiTab-root:hover {
+  color: white !important;
+  opacity: 1 !important;
+}
+
+/* Logo Animation */
+@keyframes pulse {
+  0% {
+    transform: scale(1) rotate(0deg);
+  }
+  50% {
+    transform: scale(1.1) rotate(5deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+/* Logo Hover Effect */
+.MuiBox-root img[alt="Movie Collection Logo"] {
+  transition: all 0.3s ease-in-out;
+}
+
+.MuiBox-root img[alt="Movie Collection Logo"]:hover {
+  transform: scale(1.2) rotate(10deg);
+  filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.6));
+}
+
+/* Movie Background Animation */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
